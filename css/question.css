@@ -51,5 +51,5 @@ body {
 .question-box .choice {
     font-size: 22px;
     border-radius: 120px;
-    
+    cursor: pointer;
 }
